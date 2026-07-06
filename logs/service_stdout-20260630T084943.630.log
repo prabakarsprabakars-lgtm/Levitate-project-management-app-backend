@@ -1,0 +1,6 @@
+◇ injected env (12) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+Server is running on port http://localhost:9999
+[0mGET / [32m200[0m 2.011 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 0.960 ms - 150[0m
+[0mGET /wiki [33m404[0m 0.852 ms - 143[0m

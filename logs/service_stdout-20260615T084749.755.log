@@ -1,0 +1,9 @@
+◇ injected env (12) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Server is running on port http://localhost:9999
+[0mGET / [32m200[0m 59.101 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 0.970 ms - 150[0m
+[0mGET / [32m200[0m 0.296 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 0.266 ms - 150[0m
+[0mGET /.well-known/security.txt [33m404[0m 0.177 ms - 163[0m
+[0mGET /cgi-bin/luci/;stok=/locale [33m404[0m 0.588 ms - 165[0m

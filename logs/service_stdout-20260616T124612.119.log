@@ -1,0 +1,16 @@
+◇ injected env (12) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Server is running on port http://localhost:9999
+[0mGET / [32m200[0m 11.544 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 1.020 ms - 150[0m
+[0mGET /login [33m404[0m 0.228 ms - 144[0m
+[0mGET / [32m200[0m 0.248 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 0.178 ms - 150[0m
+[0mGET / [32m200[0m 0.192 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 0.179 ms - 150[0m
+[0mGET / [32m200[0m 0.168 ms - 38[0m
+[0mGET / [32m200[0m 7.056 ms - 38[0m
+[0mGET / [32m200[0m 1.094 ms - 38[0m
+[0mGET / [32m200[0m 0.167 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 16.473 ms - 150[0m
+[0mGET / [32m200[0m 0.347 ms - 38[0m

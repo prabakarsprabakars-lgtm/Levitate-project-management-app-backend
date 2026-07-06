@@ -1,0 +1,13 @@
+◇ injected env (12) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Server is running on port http://localhost:9999
+[0mGET /login?from=/ [33m404[0m 11.498 ms - 144[0m
+[0mGET / [32m200[0m 72.683 ms - 38[0m
+[0mGET / [32m200[0m 0.344 ms - 38[0m
+[0mGET / [32m200[0m 0.164 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 0.262 ms - 150[0m
+[0mGET / [32m200[0m 0.178 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 0.201 ms - 150[0m
+[0mGET / [32m200[0m 0.216 ms - 38[0m
+[0mGET / [32m200[0m 0.175 ms - 38[0m
+[0mGET / [32m200[0m 0.171 ms - 38[0m

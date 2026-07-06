@@ -1,0 +1,21 @@
+◇ injected env (12) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Server is running on port http://localhost:9999
+[0mGET / [32m200[0m 59.106 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 1.032 ms - 150[0m
+[0mGET / [32m200[0m 0.277 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 0.233 ms - 150[0m
+[0mGET / [32m200[0m 0.214 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 0.172 ms - 150[0m
+[0mGET /robots.txt [33m404[0m 0.165 ms - 149[0m
+[0mGET /.well-known/security.txt [33m404[0m 0.165 ms - 163[0m
+[0mGET /sitemap.xml [33m404[0m 0.309 ms - 150[0m
+[0mGET /llms.txt [33m404[0m 0.164 ms - 147[0m
+[0mGET / [32m200[0m 0.202 ms - 38[0m
+[0mGET /cgi-bin/luci/;stok=/locale [33m404[0m 0.203 ms - 165[0m
+[0mGET / [32m200[0m 0.690 ms - 38[0m
+[0mGET /nice%20ports%2C/Tri%6Eity.txt%2ebak [33m404[0m 0.252 ms - 174[0m
+[0mGET / [32m200[0m 0.200 ms - 38[0m
+[0mGET / [32m200[0m 44.303 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 0.199 ms - 150[0m
+[0mGET /login [33m404[0m 0.168 ms - 144[0m

@@ -1,0 +1,5 @@
+◇ injected env (12) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+Server is running on port http://localhost:9999
+[0mGET / [32m200[0m 99.420 ms - 38[0m
+[0mGET / [32m200[0m 0.369 ms - 38[0m

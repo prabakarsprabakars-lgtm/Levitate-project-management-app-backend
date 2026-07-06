@@ -1,0 +1,11 @@
+◇ injected env (12) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Server is running on port http://localhost:9999
+[0mGET http://azenv.net/ [32m200[0m 2.372 ms - 38[0m
+[0mGET / [32m200[0m 0.384 ms - 38[0m
+[0mGET / [32m200[0m 0.199 ms - 38[0m
+[0mGET / [32m200[0m 1.129 ms - 38[0m
+[0mGET / [32m200[0m 1.575 ms - 38[0m
+[0mGET /security.txt [33m404[0m 70.838 ms - 151[0m
+[0mGET / [32m200[0m 0.243 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 5.965 ms - 150[0m

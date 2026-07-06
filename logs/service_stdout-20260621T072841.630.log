@@ -1,0 +1,8 @@
+◇ injected env (12) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ⌘ enable debugging { debug: true }
+Server is running on port http://localhost:9999
+[0mPOST /api/auth/login [32m200[0m 835.774 ms - 444[0m
+[0mGET /api/users/get-all [32m200[0m 5.976 ms - 554[0m
+[0mGET /api/projects/get-all [32m200[0m 208.252 ms - 1508[0m
+[0mGET /api/tasks/project/3f152396-3596-44cc-b1a7-2b4dfe95e4a6 [32m200[0m 189.799 ms - 1468[0m
+[0mGET /api/tasks/2230b8dc-291c-4674-8281-10da4a1645d0/comments [32m200[0m 15.318 ms - 89[0m

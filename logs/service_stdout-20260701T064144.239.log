@@ -1,0 +1,8 @@
+◇ injected env (12) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Server is running on port http://localhost:9999
+[0mGET / [32m200[0m 9.028 ms - 38[0m
+[0mPOST /mcp [33m404[0m 318.437 ms - 143[0m
+[0mGET /sse [33m404[0m 0.580 ms - 142[0m
+[0mGET /favicon.ico [33m404[0m 0.169 ms - 150[0m
+[0mGET http://azenv.net/ [32m200[0m 0.345 ms - 38[0m

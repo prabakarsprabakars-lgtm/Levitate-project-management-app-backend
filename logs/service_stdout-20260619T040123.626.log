@@ -1,0 +1,11 @@
+◇ injected env (12) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Server is running on port http://localhost:9999
+[0mPOST /run [33m404[0m 4375.609 ms - 143[0m
+[0mPOST /run [33m404[0m 0.466 ms - 143[0m
+[0mGET / [32m200[0m 1.482 ms - 38[0m
+[0mGET / [32m200[0m 0.239 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 0.513 ms - 150[0m
+[0mGET /.well-known/security.txt [33m404[0m 0.324 ms - 163[0m
+[0mGET / [32m200[0m 0.193 ms - 38[0m
+[0mGET / [32m200[0m 0.169 ms - 38[0m

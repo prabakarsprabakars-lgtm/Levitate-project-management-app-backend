@@ -1,0 +1,9 @@
+◇ injected env (12) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ⌘ enable debugging { debug: true }
+Server is running on port http://localhost:9999
+[0mGET / [32m200[0m 85.787 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 1.403 ms - 150[0m
+[0mGET /robots.txt [33m404[0m 0.217 ms - 149[0m
+[0mGET /.well-known/security.txt [33m404[0m 0.166 ms - 163[0m
+[0mGET /sitemap.xml [33m404[0m 0.179 ms - 150[0m
+[0mGET /llms.txt [33m404[0m 0.143 ms - 147[0m

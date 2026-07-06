@@ -1,0 +1,15 @@
+◇ injected env (12) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Server is running on port http://localhost:9999
+[0mGET / [32m200[0m 6.007 ms - 38[0m
+[0mGET /admin/ [33m404[0m 1.785 ms - 145[0m
+[0mGET /favicon-32x32.png [33m404[0m 0.335 ms - 156[0m
+[0mGET / [32m200[0m 2.124 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 0.593 ms - 150[0m
+[0mGET / [32m200[0m 0.276 ms - 38[0m
+[0mGET / [32m200[0m 0.226 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 7.692 ms - 150[0m
+[0mGET / [32m200[0m 0.191 ms - 38[0m
+[0mGET / [32m200[0m 0.191 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 0.190 ms - 150[0m
+[0mGET /robots.txt [33m404[0m 0.189 ms - 149[0m

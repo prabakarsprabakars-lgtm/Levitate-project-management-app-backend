@@ -1,0 +1,5 @@
+◇ injected env (12) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Server is running on port http://localhost:9999
+[0mGET / [32m200[0m 2.080 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 1.090 ms - 150[0m

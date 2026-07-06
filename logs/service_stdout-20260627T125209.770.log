@@ -1,0 +1,13 @@
+◇ injected env (12) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Server is running on port http://localhost:9999
+[0mGET / [32m200[0m 2.141 ms - 38[0m
+[0mGET / [32m200[0m 0.368 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 0.900 ms - 150[0m
+[0mGET /.well-known/security.txt [33m404[0m 0.262 ms - 163[0m
+[0mGET / [32m200[0m 0.267 ms - 38[0m
+[0mGET / [32m200[0m 0.173 ms - 38[0m
+[0mGET / [32m200[0m 1.914 ms - 38[0m
+[0mGET / [32m200[0m 0.393 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 0.464 ms - 150[0m
+[0mGET / [32m200[0m 0.287 ms - 38[0m
